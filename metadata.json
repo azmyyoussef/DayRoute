@@ -1,0 +1,6 @@
+{
+  "name": "DayRoute",
+  "description": "Unify Google Maps, Calendar, and Workspace notes in one place with arrival-time scheduling and automatic drive or walk route suggestions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

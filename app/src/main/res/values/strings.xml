@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">DayRoute</string>
+
+    <!-- Navigation tabs -->
+    <string name="nav_map">Map</string>
+    <string name="nav_schedule">Today</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_workspace">Workspace</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Common actions -->
+    <string name="action_add_stop">Plan arrival</string>
+    <string name="action_save">Save plan</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_navigate">Start navigation</string>
+    <string name="action_drive">Drive</string>
+    <string name="action_walk">Walk</string>
+    <string name="action_auto">Auto</string>
+    <string name="action_add_to_calendar">Add to Calendar</string>
+    <string name="action_open_maps">Open in Maps</string>
+    <string name="action_sync_calendar">Sync Calendar</string>
+    <string name="action_grant_location">Enable location</string>
+    <string name="action_grant_notifications">Enable alerts</string>
+    <string name="action_back">Back</string>
+    <string name="action_share">Share</string>
+    <string name="action_recenter">Center map</string>
+    <string name="action_traffic">Traffic</string>
+    <string name="action_open_link">Open link</string>
+    <string name="action_email">Email</string>
+    <string name="action_done">Done</string>
+
+    <!-- Notifications -->
+    <string name="channel_departure_name">Departure alerts</string>
+    <string name="channel_departure_desc">Reminds you when it is time to drive or walk to a scheduled place.</string>
+
+    <!-- Status & messages -->
+    <string name="maps_key_banner">Native Esri Hybrid Satellite active with Satellite, Standard, OSM, and Dark layers.</string>
+    <string name="local_storage_note">Plans and notes are stored locally on this device.</string>
+    <string name="empty_schedule_title">No stops planned for this day</string>
+    <string name="empty_schedule_subtitle">Add a place with your target arrival time and DayRoute will tell you when to leave and whether to drive or walk.</string>
+</resources>
